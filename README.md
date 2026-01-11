@@ -24,6 +24,7 @@ npm install -D typescript tsx @types/node @types/express nodemon
 
 
 # RULARE:
+add key to recipe-finder/server/.env
 
 1. Serverul Express
 cd server
